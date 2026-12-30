@@ -1,0 +1,13 @@
+{
+  "name": "wax-contract-security-antipatterns",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Educational WAX/Antelope C++ security anti-patterns (vulnerable vs fixed)",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
