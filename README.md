@@ -6,6 +6,8 @@ An educational WAX / Antelope C++17 security lab pairing 5 classic, publicly doc
 
 - **Status**: Educational example — **not deployed on WAX mainnet and not audited**.
 
+At 5000 bps, amount `1844674407370955` still matches the wide fee. The next unit makes the 64-bit fee `-922337203685477`. A note of length `256` costs `384`. Length `257` is refused. [ONE-PAST-WRAP.md](ONE-PAST-WRAP.md).
+
 ## The 5 Anti-Patterns Covered
 
 | # | Anti-Pattern | Vulnerable Code | Fixed Code |
